@@ -9,6 +9,9 @@ public class Service {
         this.duration = duration;
         this.price = price;
     }
+    public displayINFO(String name, int duration, double price){
+
+    }
 
 }
 
