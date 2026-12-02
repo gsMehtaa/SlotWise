@@ -10,6 +10,12 @@ public class Service {
         this.price = price;
     }
 
+    public void displayInfo(){
+        System.out.println("Service: " + name);
+        System.out.println("Duration: " + duration + " minutes");
+        System.out.println("Price: " + "$" + price);
+
+    }
 
 }
 
