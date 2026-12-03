@@ -5,8 +5,16 @@ public class Main {
         Service beardTrim = new Service("Beard Trim", 15, 12.00);
         Service both = new Service("Haircut + Beard", 45, 40);
 
-        haircut.displayInfo();
-        beardTrim.displayInfo();
+        String serviceHair = haircut.getName();
+        int duration = haircut.getDuration();
+
+        String serviceBeard = beardTrim.getName();
+        int beardduration = beardTrim.getDuration();
+
+
+        System.out.println(serviceHair + " takes " + duration + " mins.");
+        System.out.println(serviceBeard + " takes " + beardduration + " mins.");
+
     }
 
 }
