@@ -4,7 +4,12 @@ public class Service {
     private int duration;
     private double price;
 
+
     public Service(String name, int duration, double price){
+
+        if(duration <=0){
+            throw new IllegalArgumentException("Duration must be longer than 0!");
+        }
         this.name = name;
         this.duration = duration;
         this.price = price;
