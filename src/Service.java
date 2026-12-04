@@ -10,6 +10,10 @@ public class Service {
         if(duration <=0){
             throw new IllegalArgumentException("Duration must be longer than 0!");
         }
+        if(price < 0){
+            throw new IllegalArgumentException("Price cannot be negative!");
+
+        }
         this.name = name;
         this.duration = duration;
         this.price = price;
