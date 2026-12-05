@@ -12,8 +12,8 @@ public class Service {
         }
         if(price < 0){
             throw new IllegalArgumentException("Price cannot be negative!");
-
         }
+
         this.name = name;
         this.duration = duration;
         this.price = price;
