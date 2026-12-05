@@ -4,7 +4,7 @@ public class Main {
 
         try{
 
-        Service haircut = new Service("Haircut", 9, -7);
+        Service haircut = new Service("Haircut", -3, -21);
             System.out.println("haircut duration: " + haircut.getDuration());
 
         } catch(IllegalArgumentException e) {

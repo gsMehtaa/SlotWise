@@ -7,6 +7,9 @@ public class Service {
 
     public Service(String name, int duration, double price){
 
+        if(duration <= 0 && price < 0){
+            throw new IllegalArgumentException("DURATION AND PRICE CANNOT BE NEGATIVE");
+        }
         if(duration <=0){
             throw new IllegalArgumentException("Duration must be longer than 0!");
         }
