@@ -4,7 +4,7 @@ public class Booking {
     private int bookingTime;
 
 
-    public Booking(String customerName){
+    public Booking(String customerName, int bookingTime){
         this.customerName = customerName;
         this.bookingTime = bookingTime;
     }
