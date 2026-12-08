@@ -8,4 +8,7 @@ public class Booking {
         this.customerName = customerName;
         this.bookingTime = bookingTime;
     }
+    public void makeAppt(){
+
+    }
 }
