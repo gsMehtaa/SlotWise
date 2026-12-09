@@ -1,6 +1,7 @@
 public class Booking {
 
     private String customerName;
+    private String Service;
     private int bookingTime;
 
 
