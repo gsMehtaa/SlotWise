@@ -1,9 +1,7 @@
-import java.util.SplittableRandom;
-
 public class Booking {
 
     private String customerName;
-    private String Service;
+    private Service service;
     private int bookingDate;
     private int bookingTime;
     private String bookingStatus;
@@ -17,7 +15,5 @@ public class Booking {
         this.bookingStatus = bookingStatus;
 
     }
-    public void makeAppt(){
 
-    }
 }
