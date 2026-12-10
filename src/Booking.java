@@ -1,16 +1,19 @@
+import java.time.LocalDate;
+import java.time.LocalTime;
+
 public class Booking {
 
     private String customerName;
     private Service service;
-    private int bookingDate;
-    private int bookingTime;
+    private LocalDate bookingDate;
+    private LocalTime bookingTime;
     private String bookingStatus;
 
 
-    public Booking(String customerName, String Service, int bookingDate, int bookingTime, String bookingStatus){
+    public Booking(String customerName, Service service, int bookingDate, int bookingTime, String bookingStatus){
         this.customerName = customerName;
-        this.Service = Service;
-        this.bookingDate = bookingDate;
+        this.service = service;
+        this. = bookingDate;
         this.bookingTime = bookingTime;
         this.bookingStatus = bookingStatus;
 
