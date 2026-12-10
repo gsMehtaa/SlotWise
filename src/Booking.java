@@ -10,10 +10,10 @@ public class Booking {
     private String bookingStatus;
 
 
-    public Booking(String customerName, Service service, int bookingDate, int bookingTime, String bookingStatus){
+    public Booking(String customerName, Service service, LocalDate bookingDate, LocalTime bookingTime, String bookingStatus){
         this.customerName = customerName;
         this.service = service;
-        this. = bookingDate;
+        this.bookingDate = bookingDate;
         this.bookingTime = bookingTime;
         this.bookingStatus = bookingStatus;
 

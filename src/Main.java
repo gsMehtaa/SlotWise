@@ -1,3 +1,7 @@
+
+import java.time.LocalDate;
+import java.time.LocalTime;
+
 public class Main {
 
     public static void main(String[] args){
@@ -12,6 +16,7 @@ public class Main {
         }
         System.out.println("System continues to run!");
 
+        Booking booking = new Booking("Alex", Haircut, Localdate.of(2026, 12, 15), LocalTime.of((10, 30))
 
 
 
