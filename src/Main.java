@@ -4,24 +4,18 @@ import java.time.LocalTime;
 
 public class Main {
 
-    public static void main(String[] args){
+    public static void main(String[] args) {
 
-        try{
+        Service haircut = new Service("Haircut", 30, 25.00);
 
-        Service haircut = new Service("Haircut", -3, -21);
-            System.out.println("haircut duration: " + haircut.getDuration());
+        Booking booking = new Booking(
+                "Alex",
+                haircut,
+                LocalDate.of(2026, 12, 15),
+                LocalTime.of(10, 30),
+                "Confirmed"
+        );
 
-        } catch(IllegalArgumentException e) {
-            System.out.println(e.getMessage());
-        }
-        System.out.println("System continues to run!");
-
-        Booking booking = new Booking("Alex", Haircut, Localdate.of(2026, 12, 15), LocalTime.of((10, 30))
-
-
-
-
+        System.out.println("Booking created successfully!");
     }
-
 }
-
