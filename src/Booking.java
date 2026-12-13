@@ -18,7 +18,10 @@ public class Booking {
         this.bookingStatus = bookingStatus;
     }
     public void displayBooking(){
-
+        System.out.println("Customer Name: " + customerName);
+        System.out.println("Service: " + service.getName()) ;
+        System.out.println("Time: " + bookingTime + ", " + bookingDate);
+        System.out.println("Booking: " + bookingStatus);
     }
 
 }
