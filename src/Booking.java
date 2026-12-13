@@ -16,6 +16,8 @@ public class Booking {
         this.bookingDate = bookingDate;
         this.bookingTime = bookingTime;
         this.bookingStatus = bookingStatus;
+    }
+    public void displayBooking(){
 
     }
 
