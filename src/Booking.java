@@ -23,6 +23,10 @@ public class Booking {
         System.out.println("Time: " + bookingTime + ", " + bookingDate);
         System.out.println("Booking: " + bookingStatus);
     }
-//test
-    //test2
+    public LocalTime getEndTime() {
+
+        // Your implementation goes here
+
+    }
+
 }
