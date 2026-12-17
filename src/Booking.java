@@ -26,7 +26,13 @@ public class Booking {
     public LocalTime getEndTime() {
 
         // Your implementation goes here
-
+        /*
+        Usage:
+        1. Retrieve the booking's starting time from bookingTime.
+        2. Retrieve the service's duration using service.getDuration().
+        3. Add the duration to the starting time.
+        4. Return the resulting LocalTime.
+         */
     }
 
 }
