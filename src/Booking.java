@@ -24,8 +24,7 @@ public class Booking {
         System.out.println("Booking: " + bookingStatus);
     }
     public LocalTime getEndTime() {
-
-        LocalTime end = start.plusMinutes(30);
+        //fix
     }
 
 }
