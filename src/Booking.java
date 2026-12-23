@@ -24,7 +24,8 @@ public class Booking {
         System.out.println("Booking: " + bookingStatus);
     }
     public LocalTime getEndTime() {
-        //test zzz
+        int duration = service.getDuration();
+        return bookingTime.plusMinutes(duration);
     }
 
 }
