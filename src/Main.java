@@ -17,5 +17,6 @@ public class Main {
         );
 
         System.out.println("Booking created successfully!");
+        System.out.println("Ends at: " + booking.getEndTime());
     }
 }
