@@ -9,6 +9,7 @@ public class Main {
         Service haircut = new Service("Haircut", 30, 25.00);
 
 
+
         Booking booking = new Booking(
                 "Alex",
                 haircut,
@@ -16,8 +17,8 @@ public class Main {
                 LocalTime.of(10, 30),
                 "Confirmed"
         );
-        System.out.println();
-        System.out.println("Booking created successfully!");
+
+        booking.displayBooking();
         System.out.println("Ends at: " + booking.getEndTime());
     }
 }

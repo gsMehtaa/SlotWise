@@ -19,7 +19,7 @@ public class Booking {
     }
     public void displayBooking(){
         System.out.println("Customer Name: " + customerName);
-        System.out.println("Service: " + service.getName() + "(" +service.getDuration()+ " minutes)") ;
+        System.out.println("Service: " + service.getName() + " (" +service.getDuration()+ " minutes)") ;
         System.out.println("Time: " + bookingTime + ", " + bookingDate);
         System.out.println("Booking: " + bookingStatus);
     }
